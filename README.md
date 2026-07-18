@@ -1,0 +1,2 @@
+# homestay.clone
+rent property
